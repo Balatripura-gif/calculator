@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel ="stylesheet" href = "cal1.css">
+  <title>Document</title>
+  
+</head>
+<body>
+  <div class = box>
+      <p style="color: white;  font-size:30px; padding-left:45px;
+  ">CALCULATOR</p>
+    <p id = "demo" style="color: aliceblue;"></p>
+    <p>
+      <button class = "b" onclick = "
+        cal = cal+'1';
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;
+        localStorage.setItem('result',cal);">1</button>
+        <button class = "b" onclick = "
+        cal = cal+'2';
+
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;
+        localStorage.setItem('result',cal);">2</button>
+        <button class = "b" onclick = "
+        cal = cal+'3';
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;
+        localStorage.setItem('result',cal);">3</button>
+        <button class = "c" onclick = "
+        cal = cal+'+';
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;
+        localStorage.setItem('result',cal);">+</button>
+    </p>
+    <p>
+      <button class = "b" onclick = "
+        cal = cal+'4';
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;
+        localStorage.setItem('result',cal);">4</button>
+        <button class = "b" onclick = "
+        cal = cal+'5';
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;
+        localStorage.setItem('result',cal);">5</button>
+        <button class = "b" onclick = "
+        cal = cal+'6';
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;
+        localStorage.setItem('result',cal);">6</button>
+        <button class = "c" onclick = "
+        cal = cal+'-';
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;
+        localStorage.setItem('result',cal);">-</button>
+    </p>
+    <p>
+      <button class = "b" onclick = "
+        cal = cal+'7';
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;
+        localStorage.setItem('result',cal);">7</button>
+        <button class = "b" onclick = "
+        cal = cal+'8';
+
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;
+        localStorage.setItem('result',cal)">8</button>
+        <button class = "b" onclick = "
+        cal = cal+'9';
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;
+        localStorage.setItem('result',cal);">9</button>
+        <button class = "c" onclick = "
+          cal = cal+'*';
+          console.log(cal);
+          document.getElementById('demo').innerHTML=cal;
+          localStorage.setItem('result',cal);"> *
+        </button>
+    </p>
+    <p>
+      <button class = "b" onclick = "
+        cal = cal+'0';
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;
+        localStorage.setItem('result',cal);">0</button>
+        <button class = "b" onclick = "
+        cal = cal+'.';
+    
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;">.</button>
+        <button class = "b" onclick="cal = eval(cal);
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;
+        localStorage.setItem('result',cal)">
+            =
+        </button>
+        <button class = "c" onclick = "
+        cal = cal+'/';
+        console.log(cal);
+        document.getElementById('demo').innerHTML=cal;
+        localStorage.setItem('result',cal)">/</button>
+        
+    </p>
+    <p>
+      <button class = "cl" onclick = "
+      cal='';
+      document.getElementById('demo').innerHTML=cal;
+      ">clear</button>
+    </p>
+  </div>
+  
+  <script>
+    let cal = "";
+    document.getElementById('demo').innerHTML=cal;
+    window.onload=function(){
+      let saved = localStorage.getItem("result");
+      if(saved){
+        document.getElementById('demo').innerHTML=saved;
+      }
+    }
+  </script>
+  
+  
+
+
+</body>
+</html>
